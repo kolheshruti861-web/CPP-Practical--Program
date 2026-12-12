@@ -95,10 +95,10 @@ int main() {
     rahul.show();
 
     cout << "\n=== Withdrawals ===";
-    tryWithdraw(shreya, 1500);     // success
-    tryWithdraw(shreya, 10000);    // InsufficientFunds
-    tryWithdraw(shreya, -200);     // InvalidAmount
-    tryWithdraw(shreya, 0);        // InvalidAmount
+    tryWithdraw(shruti, 1500);     // success
+    tryWithdraw(shruti, 10000);    // InsufficientFunds
+    tryWithdraw(shruti, -200);     // InvalidAmount
+    tryWithdraw(shruti, 0);        // InvalidAmount
 
     cout << "\n=== Transfers ===\n";
     try {
